@@ -1,0 +1,45 @@
+Dhtml(dynamic hyper teext markup language)
+Dhtml provides tag by which we can take inputs frm user at runtime.
+Types of controls:-
+==========================================================
+A.Text controls
+1.Text
+2.email
+3.url
+4.password
+5.<textarea></textarea>=>mltiline text box
+
+B.selection controls
+1.date
+2.number
+3.radio button
+4.checkbox
+5.combo box
+6.list box
+
+C.File  
+1.File
+
+D.Button control 
+1.button <client side>
+2.reset <clear fields>
+3.submit <server side>
+
+note:-<input> tag --> al tag design with help of input tag except combo box,list box ,text area.
+=====================================================================================
+                CSS:-
+    (CAscading style sheet)
+    css is use for styleing your webpage.
+    css provide properties+values which make our webpage attractive.css use on html+Dhtml
+    controls.
+    types of css:--
+    ======================================================
+    1.inline css:- inside the tag
+    2.internal css:-within a webpage
+    3.extenal css:- within a project
+
+    1.inline css:-inside a tag
+    exp.
+    <p style="baground:red">...</p>
+
+    2.internal css:--
