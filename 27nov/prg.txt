@@ -1,0 +1,6 @@
+css box model
+css box model is a collective of boxes that wraps
+around every html templatee.
+it design with <div> tag
+which includes following properties margin,border,padding and inside padding we
+maintain content.
