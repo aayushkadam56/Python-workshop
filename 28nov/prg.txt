@@ -1,0 +1,30 @@
+JAVASCRIPT:-- it is client side scripting language.and it is use for validation ,animation ,and effect.
+              Types of Js:-
+              1)internal js:-within a webpage
+              2)external js:-within a project.
+
+    1):--internal js:-within a webpage
+        <script>
+                //write js code here
+        </script>
+    
+    JAVAscript event:-
+                    event is an action.when action is occurs in a peorgrm it is callrd a function.
+                    types of javascript event.
+
+                    1)onclick()
+=============================================================================================================================
+                    Regular expression:-
+                                        it is a sequence of character+no.+symbol,
+                                          its a search pattern,which check the given data is in correct form or not.
+                                regexlib.com
+
+                            test():-its a predefined function in js to check the regular expression on dhtml control;
+                        standard regular expression list
+                        ------------------------------------------------
+                        `1). only character /^[a-zA-Z]+$/
+                        2). indian mobile no.
+                            /^[6-9]\d{9}$/
+                        3).for password.
+                        /^[a-zA-Z0-9!@#$&_*]+$/
+                        5).

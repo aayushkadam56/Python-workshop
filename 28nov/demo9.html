@@ -1,0 +1,27 @@
+<html>
+    <head>
+        <script>
+           function validation()
+           {
+                var firstname,reg1
+                firstname=document.getElementById("firstname").value
+                reg1=/^[a-zA-Z]+$/
+                if(firstname.length==0)
+                {
+                    alert("enter first name")
+                }
+                else if(!reg1.test(firstname))
+                {
+                    alert("enter only character")
+                }
+           }
+        </script>
+        
+    </head>
+    <body>
+        first name<input type="text" id="firstname">
+        <br>
+        <input type="button" value="create profile"
+        onclick="validation()">
+    </body>
+</html>
