@@ -1,0 +1,37 @@
+<html>
+    <head>
+        <style>
+            .container
+            {
+                background:aqua;
+                display:flex;
+                /*flex-direction:column;*/
+                flex-wrap:wrap;
+                justify-content:space-around;
+                /*flex-direction:column-reverse;*/
+                /*flex-direction:row-reverse;*/
+            }
+            .container div
+            {
+                padding:20px;
+                background:rgb(115, 115, 213);
+                margin:10px;
+                flex:1 1 10px;                   
+            }
+            @media(max-width:600px)
+            {
+                .container
+                {
+                    flex-direction:column;
+                }
+            }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <div>div1</div>
+            <div>div2</div>
+            <div>div3</div>
+        </div>
+    </body>
+</html>

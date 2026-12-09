@@ -1,0 +1,18 @@
+HTML5  new tags
+1.<audio></audio>
+2.<video></video>
+3.<mark></mark>
+4.<ins></ins>
+5.<del></del>
+6.<button> </button>
+semantic tags
+1.<header></header>
+2.<nav></nav> ==>menu
+3.<article></article>==>for paragraph
+<aside></aside> for blog/post
+<footer></footer>
+==================================================================
+bootstrap
+Bootstrap; provides per defined classes which makes our werb pages
+respoonsive .Responsive menans a page can run on mobile,tablet and
+desktop
